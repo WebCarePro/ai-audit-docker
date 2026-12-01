@@ -1,5 +1,5 @@
 # Robots.txt for WebCare Pro AI-Ready & GEO Audit Tool
-# Public Canonical Endpoint: https://webcarespro.com/ai-audit/
+# Public Canonical Endpoint: https://webcarepro.dev/ai-audit/
 
 User-agent: *
 # Allow indexing of main tool landing page
@@ -86,5 +86,5 @@ Disallow: /geo-test/
 Disallow: /ai-readiness/
 
 # Machine-Readable AI Context
-LLM-Full-Context: https://webcarespro.com/ai-audit/llms.txt
-Sitemap: https://webcarespro.com/sitemap.xml
+LLM-Full-Context: https://webcarepro.dev/ai-audit/llms.txt
+Sitemap: https://webcarepro.dev/sitemap.xml

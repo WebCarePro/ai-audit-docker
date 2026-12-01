@@ -122,16 +122,16 @@ WebCare Pro provides elite, direct 1-on-1 Linux server engineering, performance 
 
 | Service | Focus & Deliverables |
 |---|---|
-| 🖥️ **[Managed Linux Server Administration](https://webcarespro.com/services/managed-server-administration)** | Dedicated sysadmin, OS hardening, kernel updates, security patching, Docker/container operations, and 24/7 proactive monitoring. |
-| ⚡ **[Website Speed & Core Web Vitals](https://webcarespro.com/services/website-speed-optimization)** | 90–100 Google PageSpeed scores, LCP/INP optimization, advanced server caching (Redis, Varnish, FastCGI), and database query tuning. |
-| 🛡️ **[Website Hack Recovery & Security Hardening](https://webcarespro.com/services/website-hack-recovery-security)** | Emergency malware removal, blacklist removal, WAF deployment, DDoS mitigation, and server-level intrusion prevention. |
-| 🔄 **[Zero-Downtime Server Migration](https://webcarespro.com/services/website-transfer)** | Seamless server-to-server and cloud migrations (AWS, DigitalOcean, Hetzner, Vultr, Linode) with zero loss of data or downtime. |
-| 🌐 **[Domain, DNS & Cloudflare Architecture](https://webcarespro.com/services/domain-dns-setup)** | Enterprise Cloudflare setup, DNSSEC, SSL/TLS full strict configuration, email deliverability records (SPF, DKIM, DMARC), and edge routing. |
-| 🔧 **[Server Troubleshooting & Error Resolution](https://webcarespro.com/services/website-server-troubleshooting)** | Immediate diagnosis and resolution of 500 Internal Server Errors, 502/504 Bad Gateways, high CPU/RAM bottlenecks, and database deadlocks. |
-| 🤝 **[White-Label Agency Support](https://webcarespro.com/services/white-label-agency-support)** | Invisible tier-3 server engineering and technical maintenance for web design and marketing agencies. |
-| 📚 **[Operations Knowledge Hub](https://webcarespro.com/operations-hub)** | In-depth technical guides, sysadmin architectures, and DevOps benchmarks. |
+| 🖥️ **[Managed Linux Server Administration](https://webcarepro.dev/services/managed-server-administration)** | Dedicated sysadmin, OS hardening, kernel updates, security patching, Docker/container operations, and 24/7 proactive monitoring. |
+| ⚡ **[Website Speed & Core Web Vitals](https://webcarepro.dev/services/website-speed-optimization)** | 90–100 Google PageSpeed scores, LCP/INP optimization, advanced server caching (Redis, Varnish, FastCGI), and database query tuning. |
+| 🛡️ **[Website Hack Recovery & Security Hardening](https://webcarepro.dev/services/website-hack-recovery-security)** | Emergency malware removal, blacklist removal, WAF deployment, DDoS mitigation, and server-level intrusion prevention. |
+| 🔄 **[Zero-Downtime Server Migration](https://webcarepro.dev/services/website-transfer)** | Seamless server-to-server and cloud migrations (AWS, DigitalOcean, Hetzner, Vultr, Linode) with zero loss of data or downtime. |
+| 🌐 **[Domain, DNS & Cloudflare Architecture](https://webcarepro.dev/services/domain-dns-setup)** | Enterprise Cloudflare setup, DNSSEC, SSL/TLS full strict configuration, email deliverability records (SPF, DKIM, DMARC), and edge routing. |
+| 🔧 **[Server Troubleshooting & Error Resolution](https://webcarepro.dev/services/website-server-troubleshooting)** | Immediate diagnosis and resolution of 500 Internal Server Errors, 502/504 Bad Gateways, high CPU/RAM bottlenecks, and database deadlocks. |
+| 🤝 **[White-Label Agency Support](https://webcarepro.dev/services/white-label-agency-support)** | Invisible tier-3 server engineering and technical maintenance for web design and marketing agencies. |
+| 📚 **[Operations Knowledge Hub](https://webcarepro.dev/operations-hub)** | In-depth technical guides, sysadmin architectures, and DevOps benchmarks. |
 
-👉 **[Explore All 12+ Professional Services](https://webcarespro.com/services)**
+👉 **[Explore All 12+ Professional Services](https://webcarepro.dev/services)**
 
 ---
 
@@ -150,17 +150,17 @@ WebCare Pro provides elite, direct 1-on-1 Linux server engineering, performance 
 
 | Channel | Contact & Link |
 |---|---|
-| 🌐 **Main Website** | [https://webcarespro.com](https://webcarespro.com) |
-| 🔍 **Live AI Audit Engine** | [https://webcarespro.com/ai-audit](https://webcarespro.com/ai-audit) |
+| 🌐 **Main Website** | [https://webcarepro.dev](https://webcarepro.dev) |
+| 🔍 **Live AI Audit Engine** | [https://webcarepro.dev/ai-audit](https://webcarepro.dev/ai-audit) |
 | 💬 **WhatsApp Direct** | [+880 1322-691090](https://wa.me/8801322691090) |
 | 👥 **Microsoft Teams** | [Connect on Teams](https://teams.live.com/l/invite/FEAI60zv48mwbIKhA?v=g1) |
-| 📧 **Direct Email** | [hello@webcarespro.com](mailto:hello@webcarespro.com) |
+| 📧 **Direct Email** | [hello@webcarepro.dev](mailto:hello@webcarepro.dev) |
 | 💼 **Upwork Profile** | [Mir Alamin on Upwork](https://www.upwork.com/freelancers/~0162afa9a578170c67) |
 | 👔 **LinkedIn** | [linkedin.com/in/miralamin](https://www.linkedin.com/in/miralamin/) |
 | 🐙 **GitHub** | [github.com/WebCarePro](https://github.com/WebCarePro) |
 | 🐦 **X (Twitter)** | [@WebCarePro](https://x.com/WebCarePro) |
 | 📘 **Facebook** | [facebook.com/WebCareProHQ](https://facebook.com/WebCareProHQ) |
-| 🤖 **AI Agent Protocol** | [https://webcarespro.com/llms.txt](https://webcarespro.com/llms.txt) |
+| 🤖 **AI Agent Protocol** | [https://webcarepro.dev/llms.txt](https://webcarepro.dev/llms.txt) |
 
 ---
 
